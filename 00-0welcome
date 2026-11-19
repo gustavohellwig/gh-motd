@@ -710,3 +710,14 @@ else
 fi
 
 printf '\n'
+# ----------------------------------------------------------
+# CUSTOM REBOOT REQUIRED BANNER
+# ----------------------------------------------------------
+# Customize this text as desired. The banner appears only when a reboot
+# has been requested by the system (for example, after kernel updates).
+REBOOT_BANNER_TEXT="*** System Restart Required ***"
+
+if [[ -f /var/run/reboot-required ]]; then
+    printf '\n%s%s%s\n' "$BOLD_RED" "$REBOOT_BANNER_TEXT" "$RESET" | /usr/games/lolcat -f 2>/dev/null
+fi
+printf '\n'
