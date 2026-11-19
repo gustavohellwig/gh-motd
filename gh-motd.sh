@@ -61,7 +61,7 @@ if ! bash -n "$DOWNLOAD_TMP"; then
 fi
 
 sudo find "$MOTD_DIR" -maxdepth 1 -type f -exec chmod a-x {} + >/dev/null 2>&1
-sudo find "$MOTD_DIR" -maxdepth 1 -type f \( -name "00-0welcome" -o -name "80-keyhelp" -o -name "98-reboot-required" \) -exec chmod a+x {} + >/dev/null 2>&1
+sudo find "$MOTD_DIR" -maxdepth 1 -type f \( -name "00-0welcome" -o -name "80-keyhelp" \) -exec chmod a+x {} + >/dev/null 2>&1
 sudo find /etc/update-motd.d/ -maxdepth 1 -type l -delete >/dev/null 2>&1
 # ! -name "85-fwupd"
 # ! -name "91-release-upgrade"
