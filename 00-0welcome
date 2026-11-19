@@ -708,8 +708,8 @@ else
         print_pair "$left_plain" "$left_render" "$right_render"
     done
 fi
-
 printf '\n'
+
 # ----------------------------------------------------------
 # CUSTOM REBOOT REQUIRED BANNER
 # ----------------------------------------------------------
@@ -719,5 +719,5 @@ REBOOT_BANNER_TEXT="*** System Restart Required ***"
 
 if [[ -f /var/run/reboot-required ]]; then
     printf '\n%s%s%s\n' "$BOLD_RED" "$REBOOT_BANNER_TEXT" "$RESET" | /usr/games/lolcat -f 2>/dev/null
+    printf '\n'
 fi
-printf '\n'
