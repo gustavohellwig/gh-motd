@@ -681,10 +681,10 @@ if [[ "$SHOW_LOCAL_LAYOUT" == true ]]; then
     for line in "${BANNER_COLOR[@]}"; do
         printf '%s\n' "$line"
     done
-    printf '\n'
-    for line in "${BOTTOM_LEFT[@]}"; do
-        printf '%s\n' "$line"
-    done
+    # printf '\n'
+    # for line in "${BOTTOM_LEFT[@]}"; do
+    #     printf '%s\n' "$line"
+    # done
 else
     # SSH or uncertain session: keep the full four-corner dashboard.
     TOP_LINES=${#BANNER_PLAIN[@]}
